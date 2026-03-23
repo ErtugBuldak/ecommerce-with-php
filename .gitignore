@@ -1,0 +1,24 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Laravel backend
+ecommerce-backend-laravel-app/.env
+ecommerce-backend-laravel-app/.env.backup
+ecommerce-backend-laravel-app/.env.production
+ecommerce-backend-laravel-app/vendor/
+ecommerce-backend-laravel-app/node_modules/
+ecommerce-backend-laravel-app/public/build/
+ecommerce-backend-laravel-app/public/hot
+ecommerce-backend-laravel-app/public/storage
+ecommerce-backend-laravel-app/storage/*.key
+ecommerce-backend-laravel-app/storage/pail
+
+# React frontend
+ecommerce-project/node_modules/
+ecommerce-project/dist/
+ecommerce-project/dist-ssr/
+ecommerce-project/.env.local
